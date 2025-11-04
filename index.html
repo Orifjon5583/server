@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Buyruqlari Bo'yicha Ekspert Quiz</title>
+    <!-- CSS faylini ulash -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1 id="main-title">Linux Buyruqlari Bo'yicha Ekspert Quiz</h1>
+        
+        <div id="stage-selection">
+            <h2>Bosqichni tanlang:</h2>
+            <button class="stage-btn" data-stage="1">1-Bosqich: Test Savollari (Asosiy tushunchalar)</button>
+            <button class="stage-btn" data-stage="2">2-Bosqich: Yozma Javob (Fayl va papkalarni boshqarish)</button>
+            <button class="stage-btn" data-stage="3">3-Bosqich: Amaliyot (Tizim, tarmoq va ruxsatlar)</button>
+        </div>
+
+        <div id="quiz-content" style="display: none;">
+            <div id="progress-container"></div>
+            <div id="question-container"></div>
+            <div id="answer-container"></div>
+            <div id="feedback-container"></div>
+            <div id="controls-container">
+                <button id="next-btn">Keyingi Savol</button>
+                <button id="main-menu-btn">Asosiy Menyu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript faylini ulash -->
+    <script src="script.js"></script>
+</body>
+</html>

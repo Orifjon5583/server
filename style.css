@@ -1,0 +1,160 @@
+/* Umumiy uslublar */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Quiz konteyneri */
+.quiz-container {
+    background-color: #252526;
+    border: 1px solid #3c3c3c;
+    border-radius: 10px;
+    padding: 30px;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+h1 {
+    color: #569cd6;
+    margin-bottom: 20px;
+}
+
+#progress-container {
+    margin-bottom: 25px;
+    font-size: 1.1em;
+    color: #cccccc;
+}
+
+#question-container {
+    margin-bottom: 25px;
+    font-size: 1.4em;
+    line-height: 1.5;
+    min-height: 80px;
+}
+
+/* Javoblar uchun uslublar */
+#answer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    background-color: #333333;
+    border: 1px solid #555555;
+    color: #d4d4d4;
+    padding: 15px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn:hover:not(:disabled) {
+    background-color: #444444;
+    border-color: #777777;
+}
+
+.btn.correct {
+    background-color: #28a745; /* Yashil */
+    border-color: #28a745;
+    color: white;
+}
+
+.btn.incorrect {
+    background-color: #dc3545; /* Qizil */
+    border-color: #dc3545;
+    color: white;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Yozma javob uchun input va tugma */
+.written-answer-input {
+    background-color: #3c3c3c;
+    border: 1px solid #555555;
+    color: #d4d4d4;
+    padding: 15px;
+    font-size: 1.2em;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.submit-btn {
+    background-color: #0e639c;
+    border: none;
+    color: white;
+    padding: 15px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #157dc5;
+}
+
+/* Fikr-mulohaza va keyingi tugma */
+#feedback-container {
+    margin-top: 20px;
+    font-size: 1.3em;
+    font-weight: bold;
+    min-height: 30px;
+}
+
+#controls-container button {
+    background-color: #569cd6;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+    display: none; /* Boshida ko'rinmas */
+}
+
+#controls-container button:hover {
+    background-color: #67abed;
+}
+
+/* Bosqichni tanlash menyusi */
+#stage-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.stage-btn {
+    background-color: #0e639c;
+    border: none;
+    color: white;
+    padding: 20px;
+    font-size: 1.2em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.stage-btn:hover {
+    background-color: #157dc5;
+}
